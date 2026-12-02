@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Calendar</title>
+<meta name="description" content="Events, timed tasks and habits on one calendar - synced with ATOM.">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Calendar">
+<meta name="referrer" content="no-referrer">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="kit.css?v=19">
+<link rel="stylesheet" href="app.css?v=19">
+</head>
+<body>
+<div class="shell">
+  <main class="main">
+    <header class="top"><div class="bar">
+      <div class="lead"><button class="icon-btn" id="btn-settings" aria-label="Settings"></button><button class="icon-btn" id="btn-layers" aria-label="Calendars"></button></div>
+      <div class="small" id="small"></div>
+      <div class="trail"><button class="btn ghost sm" id="btn-today">Today</button><button class="icon-btn" id="btn-add" aria-label="New event"></button></div>
+    </div></header>
+    <div class="large titlerow">
+      <div style="min-width:0"><div class="eyebrow" id="eyebrow"></div><h1 class="h1" id="title"></h1></div>
+      <div class="stepper" id="stepper"><button class="icon-btn" id="btn-prev" aria-label="Previous"></button><button class="icon-btn" id="btn-next" aria-label="Next"></button></div>
+    </div>
+    <div id="strip" class="strip"></div>
+    <div class="wrap" id="page"></div>
+  </main>
+</div>
+<nav class="tabbar" aria-label="Views"><div class="tabbar-in" id="tabbar"></div></nav>
+<script src="kit.js?v=19"></script>
+<script src="model.js?v=19"></script>
+<script src="jalali.js?v=19"></script>
+<script src="docsync.js?v=19"></script>
+<script src="habitsync.js?v=19"></script>
+<script src="hub.js?v=19"></script>
+<script src="widgets.js?v=19"></script>
+<script src="app.js?v=19"></script>
+</body>
+</html>
