@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://api.github.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Calendar</title>
+<meta name="description" content="Your events, Persian occasions and Canadian holidays, in English or Farsi - synced with ATOM.">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Calendar">
+<meta name="referrer" content="no-referrer">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script src="boot.js?v=503c1625cd"></script>
+<link rel="preload" href="fonts/Rubik-arabic-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="kit.css?v=503c1625cd">
+<link rel="stylesheet" href="app.css?v=503c1625cd">
+</head>
+<body>
+<div class="shell">
+  <main class="main">
+    <header class="top"><div class="bar">
+      <div class="lead"></div>
+      <div class="small" id="small"></div>
+      <div class="trail"><button class="btn ghost sm lang-btn" id="btn-lang" aria-label="تغییر به فارسی">فا</button><button class="icon-btn" id="btn-search" aria-label="Search"></button><button class="icon-btn" id="btn-settings" aria-label="Settings"></button></div>
+    </div></header>
+    <div class="large"><div class="eyebrow" id="eyebrow"></div><h1 class="h1" id="title" dir="auto"></h1></div>
+    <div class="calnav">
+      <button class="btn ghost sm" id="btn-layers"></button>
+      <div class="stepper" id="stepper"><button class="icon-btn" id="btn-prev" aria-label="Previous"></button><button class="btn ghost sm" id="btn-today">Today</button><button class="icon-btn" id="btn-next" aria-label="Next"></button></div>
+    </div>
+    <div id="strip" class="strip"></div>
+    <div class="wrap" id="page"></div>
+  </main>
+</div>
+<nav class="tabbar" aria-label="Views"><div class="tabbar-in" id="tabbar"></div></nav>
+<button class="fab" id="btn-add" aria-label="New event"></button>
+<script src="kit.js?v=503c1625cd"></script>
+<script src="model.js?v=503c1625cd"></script>
+<script src="jalali.js?v=503c1625cd"></script>
+<script src="i18n.js?v=503c1625cd"></script>
+<script src="calx.js?v=503c1625cd"></script>
+<script src="docsync.js?v=503c1625cd"></script>
+<script src="habitsync.js?v=503c1625cd"></script>
+<script src="hub.js?v=503c1625cd"></script>
+<script src="widgets.js?v=503c1625cd"></script>
+<script src="app.js?v=503c1625cd"></script>
+</body>
+</html>
